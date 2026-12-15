@@ -1,0 +1,81 @@
+OrderID,Date,Region,Product,Category,Quantity,UnitPrice,Rating,Month,Revenue,OrderSize
+1001,2026-01-04,North,Pen Set,Stationery,3.0,150,3.0,January,450.0,Regular
+1002,2026-01-05,North,Notebook,Stationery,4.0,60,1.0,January,240.0,Regular
+1003,2026-01-15,West,Desk,Furniture,6.0,9000,2.9,January,54000.0,Large
+1004,2026-01-16,South,Office Chair,Furniture,7.0,6500,1.0,January,45500.0,Regular
+1005,2026-01-17,South,Notebook,Stationery,3.0,60,2.0,January,180.0,Regular
+1006,2026-01-18,South,Laptop,Electronics,6.0,55000,4.0,January,330000.0,Large
+1007,2026-01-20,North,Office Chair,Furniture,4.0,6500,1.0,January,26000.0,Regular
+1008,2026-01-22,West,Laptop,Electronics,7.0,55000,5.0,January,385000.0,Large
+1009,2026-01-23,South,Pen Set,Stationery,4.0,150,4.0,January,600.0,Regular
+1010,2026-01-28,North,Phone,Electronics,3.0,22000,4.0,January,66000.0,Large
+1011,2026-01-30,North,Desk,Furniture,3.0,9000,1.0,January,27000.0,Regular
+1012,2026-01-30,South,Notebook,Stationery,7.0,60,5.0,January,420.0,Regular
+1013,2026-01-31,South,Headphones,Electronics,1.0,2500,1.0,January,2500.0,Regular
+1014,2026-02-01,North,Laptop,Electronics,2.0,55000,5.0,February,110000.0,Large
+1015,2026-02-06,West,Headphones,Electronics,2.0,2500,2.9,February,5000.0,Regular
+1016,2026-02-12,East,Office Chair,Furniture,2.0,6500,1.0,February,13000.0,Regular
+1017,2026-02-17,West,Office Chair,Furniture,4.0,6500,4.0,February,26000.0,Regular
+1018,2026-02-17,South,Office Chair,Furniture,3.0,6500,5.0,February,19500.0,Regular
+1019,2026-02-17,East,Desk,Furniture,1.0,9000,3.0,February,9000.0,Regular
+1020,2026-02-19,East,Headphones,Electronics,1.0,2500,3.0,February,2500.0,Regular
+1021,2026-02-24,East,Desk,Furniture,2.0,9000,4.0,February,18000.0,Regular
+1022,2026-02-25,West,Office Chair,Furniture,2.0,6500,4.0,February,13000.0,Regular
+1023,2026-02-25,North,Notebook,Stationery,1.0,60,5.0,February,60.0,Regular
+1024,2026-02-27,West,Laptop,Electronics,2.0,55000,3.0,February,110000.0,Large
+1025,2026-03-02,West,Notebook,Stationery,1.0,60,5.0,March,60.0,Regular
+1026,2026-03-03,South,Laptop,Electronics,4.0,55000,3.0,March,220000.0,Large
+1027,2026-03-03,North,Phone,Electronics,1.0,22000,1.0,March,22000.0,Regular
+1028,2026-03-07,West,Office Chair,Furniture,4.0,6500,1.0,March,26000.0,Regular
+1029,2026-03-07,South,Office Chair,Furniture,6.0,6500,5.0,March,39000.0,Regular
+1030,2026-03-10,South,Desk,Furniture,7.0,9000,2.9,March,63000.0,Large
+1031,2026-03-15,North,Phone,Electronics,5.0,22000,2.0,March,110000.0,Large
+1032,2026-03-15,East,Notebook,Stationery,7.0,60,5.0,March,420.0,Regular
+1033,2026-03-17,East,Desk,Furniture,7.0,9000,3.0,March,63000.0,Large
+1034,2026-03-19,South,Office Chair,Furniture,2.0,6500,1.0,March,13000.0,Regular
+1035,2026-03-22,South,Headphones,Electronics,3.0,2500,5.0,March,7500.0,Regular
+1036,2026-03-22,South,Office Chair,Furniture,3.0,6500,1.0,March,19500.0,Regular
+1037,2026-03-22,East,Notebook,Stationery,2.0,60,1.0,March,120.0,Regular
+1038,2026-03-24,West,Phone,Electronics,7.0,22000,1.0,March,154000.0,Large
+1039,2026-03-24,South,Notebook,Stationery,1.0,60,3.0,March,60.0,Regular
+1040,2026-03-25,North,Headphones,Electronics,6.0,2500,4.0,March,15000.0,Regular
+1041,2026-03-25,East,Notebook,Stationery,6.0,60,4.0,March,360.0,Regular
+1042,2026-03-30,North,Office Chair,Furniture,4.0,6500,4.0,March,26000.0,Regular
+1043,2026-03-31,West,Notebook,Stationery,7.0,60,3.0,March,420.0,Regular
+1044,2026-03-31,South,Notebook,Stationery,5.0,60,4.0,March,300.0,Regular
+1045,2026-03-31,East,Desk,Furniture,2.0,9000,1.0,March,18000.0,Regular
+1046,2026-04-01,East,Laptop,Electronics,7.0,55000,3.0,April,385000.0,Large
+1047,2026-04-09,South,Notebook,Stationery,7.0,60,1.0,April,420.0,Regular
+1048,2026-04-15,East,Phone,Electronics,6.0,22000,3.0,April,132000.0,Large
+1049,2026-04-20,North,Office Chair,Furniture,3.0,6500,2.9,April,19500.0,Regular
+1050,2026-04-23,West,Notebook,Stationery,3.0,60,1.0,April,180.0,Regular
+1051,2026-04-24,North,Notebook,Stationery,1.0,60,4.0,April,60.0,Regular
+1052,2026-04-30,East,Laptop,Electronics,1.0,55000,5.0,April,55000.0,Large
+1053,2026-04-30,South,Office Chair,Furniture,1.0,6500,4.0,April,6500.0,Regular
+1054,2026-05-04,South,Phone,Electronics,4.0,22000,1.0,May,88000.0,Large
+1055,2026-05-06,South,Office Chair,Furniture,7.0,6500,3.0,May,45500.0,Regular
+1056,2026-05-06,East,Pen Set,Stationery,4.0,150,1.0,May,600.0,Regular
+1057,2026-05-06,West,Laptop,Electronics,4.0,55000,3.0,May,220000.0,Large
+1058,2026-05-07,North,Phone,Electronics,7.0,22000,4.0,May,154000.0,Large
+1059,2026-05-10,South,Office Chair,Furniture,5.0,6500,5.0,May,32500.0,Regular
+1060,2026-05-10,East,Desk,Furniture,7.0,9000,4.0,May,63000.0,Large
+1061,2026-05-10,East,Phone,Electronics,4.0,22000,5.0,May,88000.0,Large
+1062,2026-05-10,East,Pen Set,Stationery,1.0,150,1.0,May,150.0,Regular
+1063,2026-05-11,South,Headphones,Electronics,6.0,2500,1.0,May,15000.0,Regular
+1064,2026-05-13,East,Notebook,Stationery,7.0,60,3.0,May,420.0,Regular
+1065,2026-05-17,South,Headphones,Electronics,5.0,2500,3.0,May,12500.0,Regular
+1066,2026-05-18,North,Laptop,Electronics,4.0,55000,2.0,May,220000.0,Large
+1067,2026-05-19,North,Notebook,Stationery,3.0,60,2.9,May,180.0,Regular
+1068,2026-05-21,South,Desk,Furniture,6.0,9000,2.0,May,54000.0,Large
+1069,2026-05-23,West,Laptop,Electronics,3.0,55000,3.0,May,165000.0,Large
+1070,2026-05-26,South,Laptop,Electronics,1.0,55000,1.0,May,55000.0,Large
+1071,2026-05-27,South,Desk,Furniture,2.0,9000,3.0,May,18000.0,Regular
+1072,2026-06-04,East,Phone,Electronics,2.0,22000,5.0,June,44000.0,Regular
+1073,2026-06-12,North,Office Chair,Furniture,2.0,6500,1.0,June,13000.0,Regular
+1074,2026-06-12,North,Desk,Furniture,2.0,9000,2.0,June,18000.0,Regular
+1075,2026-06-13,South,Desk,Furniture,7.0,9000,2.0,June,63000.0,Large
+1076,2026-06-18,West,Notebook,Stationery,5.0,60,2.9,June,300.0,Regular
+1077,2026-06-22,South,Office Chair,Furniture,7.0,6500,3.0,June,45500.0,Regular
+1078,2026-06-23,North,Laptop,Electronics,6.0,55000,2.0,June,330000.0,Large
+1079,2026-06-24,East,Notebook,Stationery,3.0,60,5.0,June,180.0,Regular
+1080,2026-06-29,North,Pen Set,Stationery,3.0,150,5.0,June,450.0,Regular
